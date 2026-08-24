@@ -27,8 +27,11 @@ Wybieramy
 ### Konfiguracja
 
 Możemy wybrać czy kontener ma być uruchamiany przy uruchomieniu hosta.
+
 ![image-20260823231453693](/home/trolla/Dokumenty/Homelab/Images/Zrzut ekranu_20260823_231409.png)
 
 **Start Shutdown order** określa priorytet zakańczania uruchamiania przydatne gdy jedna usługa zależy od innej.
 
 **Unprivlage Cointeiner** Generalnie bezpiezniejsze na Yes. Nie ma bezpośredniego mapowanie na użytkownika root hosta.
+
+**Nesting** pozwala na wirtualizację przez kontener

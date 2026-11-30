@@ -6,7 +6,7 @@ Możemy tworzyć **LXC** czyli Linux Cointainer.  Ten rodzaj kontenerów jest ci
 
 Musimy pobrać **Template** nim stworzymy kontener.
 
-![image-20260823225942768](/home/trolla/Dokumenty/Homelab/Images/image-20260823225942768.png)
+![image-20260823225942768](../Images/image-20260823225942768.png)
 
 ## Tworzenie Kontenera
 
@@ -28,7 +28,7 @@ Wybieramy
 
 Możemy wybrać czy kontener ma być uruchamiany przy uruchomieniu hosta.
 
-![image-20260823231453693](/home/trolla/Dokumenty/Homelab/Images/Zrzut ekranu_20260823_231409.png)
+![image-20260823231453693](../Images/Zrzut ekranu_20260823_231409.png)
 
 **Start Shutdown order** określa priorytet zakańczania uruchamiania przydatne gdy jedna usługa zależy od innej.
 
